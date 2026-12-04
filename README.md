@@ -7,6 +7,9 @@ Multiple cool arcade style games for free in this pack.
 As time goes on, more and more games roll out. 
 Stop wasting time with those OTHER Arcade games, and get the highest score you can get.
 
+Power Pack 2:
+Hey everybody! I’ve got a surprise. It’s the Purplecade Power Pack 2. A colossal collection of games, arcade style, puzzle, platformer, you name it, all for FREE! So, what are you waiting for? Sit back, grab some snacks, and have a blast getting the highest score or best time in all of the games.
+
 Manuals
 
 Power Pack 1:
@@ -67,4 +70,5 @@ https://docs.google.com/document/d/1IesqIWywmwNv9helXN0zcM6XLMQraTLgJFYQdnVo-Xw/
 
 Power Pack 2:
 
-Coming Soon… ❓❓❓
+Break Ricochet:
+https://docs.google.com/document/d/1L-RZmEGdWyUXfXtExaTbl7XFktbRjCSj7Sz4ONkP9nQ/edit?usp=drivesdk
