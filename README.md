@@ -72,3 +72,6 @@ Power Pack 2:
 
 Break Ricochet:
 https://docs.google.com/document/d/1L-RZmEGdWyUXfXtExaTbl7XFktbRjCSj7Sz4ONkP9nQ/edit?usp=drivesdk
+
+Purple Metal World:
+https://docs.google.com/document/d/1PosAJVhpv_LHm8htdsuqXa9ece9WDS_I3SLUJTKyrq8/edit?usp=drivesdk
