@@ -81,3 +81,6 @@ https://docs.google.com/document/d/1Q2hgGUvToNrEprjcxHZR6sft7Dn9E2TxqZYN1xwk9A8/
 
 Tower Tumble:
 https://docs.google.com/document/d/1QtZMess-45NDQbVKBGvdpNxD7vWW7mf4BYW4mmhUOLU/edit?usp=drivesdk
+
+Men In Dead Clock Maker:
+https://docs.google.com/document/d/1S1urIFoDHH7Bx38mj86xwkDZxtXDYTkBN7wAfn3_GXE/edit?usp=drivesdk
