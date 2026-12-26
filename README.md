@@ -87,3 +87,6 @@ https://docs.google.com/document/d/1S1urIFoDHH7Bx38mj86xwkDZxtXDYTkBN7wAfn3_GXE/
 
 Holiday Wheels:
 https://docs.google.com/document/d/1Sbw-2ZJVo5qSmFOUs5BJSxDj6p_jJT0xbJcHIL9mnI8/edit?usp=drivesdk
+
+Cup Shock:
+https://docs.google.com/document/d/11jpLeIUUuNSpWyPuFZ_LNIciFpnd2ySijBvm1zHUYMs/edit?usp=drivesdk
